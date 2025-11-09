@@ -1,0 +1,70 @@
+Hero
+Rendre visibles ceux qui nourrissent le monde.
+Nous transformons l’activité des petits producteurs en données vérifiables pour faciliter l’accès au crédit.
+ [Rejoindre la cohorte pilote] [Demander une démo]
+Problème
+Sans données fiables, les petits exploitants restent invisibles : crédit bloqué, intrants tardifs, revenus instables, et une sécurité alimentaire fragilisée.
+Solution
+Salem rend visibles les producteurs invisibles en convertissant leurs activités en données vérifiables, pour faciliter leur accès aux crédits et aux marchés.
+Comment ça marche
+Enrôlement & carte Salem.
+Nous équipons chaque producteur d’une carte Salem avec QR code unique lors de son enrôlement, reliée à son identité, ses parcelles et son calendrier cultural.
+Journal de campagne vérifiable.
+ Nos agents-agronomes collectent des données tout au long de la campagne : actes agronomiques, photos horodatées et géolocalisées, reçus d’intrants, observations. Tout alimente un journal traçable.
+Scoring & analyse .
+En fin de campagne, un Score Salem est généré et chaque producteur est catégorisé sur la base d’indicateurs clés vérifiés.
+
+IA prédictive & Blockchain — financer au rythme du réel
+IA prédictive
+Notre moteur d’IA estime le rendement attendu dès les premières semaines de campagne et réajuste la prévision à chaque nouveau signal terrain (photos, actes, intrants, météo).
+Ces projections pilotent un décaissement progressif par paliers, aligné sur l’avancement réel pour éviter le surendettement.
+Blockchain
+Chaque événement clé (enrôlement, actes agronomiques, livraison d’intrants, décaissement, collecte) est ancré sur blockchain, créant une piste d’audit immuable.
+Cette traçabilité renforce la confiance entre producteurs, financeurs et acheteurs et simplifie les contrôles (preuve d’existence, d’horodatage et d’intégrité).
+Résultats
+Producteurs : Les données améliorent l’efficacité opérationnelle et ouvrent plus facilement l’accès aux prêts agricoles.
+
+
+Institutions financières : Les données vérifiées permettent d’atteindre des segments jusqu’ici inexploités, d’accorder des crédits sur la base de preuves et d’assurer un suivi rigoureux.
+
+
+ organismes publics : , Les données permettent de  résoudre plus tôt les problèmes et soutenir une croissance durable.
+
+
+Aujourd’hui
+300 producteurs maraîchers embarqués
+
+
+60 % de femmes
+
+
+2 fournisseurs d’intrants premium partenaires
+
+
+2 institutions financières déjà onboardées dans le parcours
+
+
+Impact (tes phrases, affûtées)
+Stabilisation des revenus 
+
+
+Autonomisation des femmes
+
+
+Renforcement des communautés locales 
+
+
+Sécurité alimentaire 
+
+Producteurs & Coopératives / Groupements agricoles
+ Rejoignez nous l, pour obtenir vos  carte Salem et accéder au suivi de campagne.
+ → [Je m’inscris]
+ Institutions financière
+ Accédez à des dossiers scorés et vérifiés, prêts à financer.
+ → [Demander une démo IMF]
+Acheteurs / Off-takers
+ Sécurisez vos volumes avec de la visibilité sur calendriers et parcelles suivies.
+ → [Devenir partenaire acheteur]
+Organismes publics / Programmes
+ Pilotez l’appui sectoriel avec des indicateurs agrégés et traçables.
+ → [Entrer en contact]
